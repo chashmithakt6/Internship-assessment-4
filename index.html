@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Data Visualization Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+
+<nav class="navbar">
+    <div class="logo">
+        <span class="logo-box">LV</span>
+        <span class="logo-name">LiveViz</span>
+    </div>
+    <ul class="nav-links">
+        <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#user"><i class="fa-solid fa-user"></i> User Generator</a></li>
+        <li><a href="#weather"><i class="fa-solid fa-cloud-sun"></i> Weather</a></li>
+        <li><a href="#todo"><i class="fa-solid fa-list-check"></i> Todo</a></li>
+        <li><a href="#search"><i class="fa-solid fa-magnifying-glass"></i> Search</a></li>
+        <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+    </ul>
+    <button id="modeToggle">Dark Mode
+
+    </button>
+</nav>
+
+
+
+<section id="home" class="hero">
+    <h1>Live Data Visualization Dashboard</h1>
+    <p>Developed a responsive interactive dashboard integrating multiple utilities such as weather API, random user generator, todo manager, and live search using JavaScript.</p>
+    <button onclick="scrollToSection()">Explore Dashboard</button>
+</section>
+
+
+
+<section id="user" class="section">
+    <h2><i class="fa-solid fa-user"></i> Random User Generator</h2>
+    <button onclick="generateUser()">Generate User</button>
+    <div id="userCard"></div>
+</section>
+
+
+
+<section id="weather" class="section">
+    <h2><i class="fa-solid fa-cloud-sun"></i> Weather Search</h2>
+    <input type="text" id="city" placeholder="Enter city name">
+    <button onclick="getWeather()">Search</button>
+    <div id="weatherResult"></div>
+</section>
+
+
+
+<section id="todo" class="section">
+    <h2><i class="fa-solid fa-list-check"></i> Todo List</h2>
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+</section>
+
+
+
+
+<section id="search" class="section">
+    <h2><i class="fa-solid fa-magnifying-glass"></i> Live Product Search</h2>
+    <input type="text" id="searchInput" placeholder="Search product">
+    <ul id="productList">
+        <li>Laptop</li>
+        <li>Phone</li>
+        <li>Headphones</li>
+        <li>Keyboard</li>
+        <li>Mouse</li>
+        <li>Camera</li>
+        <li>Smartwatch</li>
+        <li>Tablet</li>
+        <li>Speaker</li>
+        <li>Monitor</li>
+    </ul>
+
+</section>
+<script src="script.js"></script>
+
+
+
+<section id="contact" class="section contact-section">
+    <h2><i class="fa-solid fa-envelope"></i> Contact Me</h2>
+    <p>If you have any questions or feedback about this dashboard, feel free to contact me.</p>
+    <div class="contact-container">
+        <div class="contact-box">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p>chashmitha@example.com</p>
+        </div>
+
+<div class="contact-box">
+    <i class="fa-solid fa-location-dot"></i>
+    <h3>Location</h3>
+    <p>Bangalore, India</p>
+</div>
+
+<div class="contact-box">
+    <i class="fa-solid fa-phone"></i>
+    <h3>Phone</h3>
+    <p>+91 98765 43210</p>
+</div>
+
+</div>
+
+</section>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+ 
+<div class="footer-about">
+    <h3>LiveViz Dashboard</h3>
+    <p>Interactive dashboard with weather API, user generator, todo manager and live search.</p>
+    <p><i class="fa-solid fa-envelope"></i> chashmitha@example.com</p>
+    <p><i class="fa-solid fa-location-dot"></i> Bangalore, India</p>
+</div>
+
+<div class="footer-links">
+    <h4>Quick Links</h4>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#user">User Generator</a></li>
+        <li><a href="#weather">Weather</a></li>
+        <li><a href="#todo">Todo</a></li>
+        <li><a href="#search">Search</a></li>
+    </ul>
+
+</div>
+</div>
+
+
+<div class="footer-social">
+    <h4>Follow</h4>
+    <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    </div>
+</div>
+
+<div class="footer-bottom">
+    <p>© 2026 LiveViz Dashboard | Developed by Your chashmitha</p>
+</div>
+
+</footer>
+
+</body>
+</html>
